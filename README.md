@@ -1,197 +1,109 @@
-<div align="center">
-
 # DevKitty
 
-### The Developer's Swiss Army Knife
+<div align="center">
 
-**100+ Free Developer Tools • Zero Signup • Privacy First**
+### The Fast, Privacy-First Developer Tools Suite & Mobile Mission Control
 
-🌐 **Website:** https://devkitty.in *(coming soon)*
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
+[![Tools: 147+](https://img.shields.io/badge/Tools-147%2B-orange.svg?style=flat-square)](https://devkitty.lovable.app/tools)
+[![Web: Live](https://img.shields.io/badge/Live_App-devkitty.lovable.app-blue.svg?style=flat-square)](https://devkitty.lovable.app)
+[![Telegram: Bot](https://img.shields.io/badge/Telegram_Bot-@Devkittybot-2CA5E0.svg?style=flat-square&logo=telegram)](https://t.me/Devkittybot)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](https://github.com/thekrishnalabs/devkitty/blob/main/CONTRIBUTING.md)
 
----
-
-*Built for developers who value speed, precision, and silent luxury.*
+**[Web App](https://devkitty.lovable.app)** • **[Documentation](https://devkitty.lovable.app/docs)** • **[Telegram Mini App](https://t.me/Devkittybot/app)** • **[Report Bug](https://github.com/thekrishnalabs/devkitty/issues)**
 
 </div>
 
 ---
 
-## About DevKitty
+## 🌟 What is DevKitty?
 
-DevKitty is a premium browser-based developer tools platform built around one simple idea:
+**DevKitty** is an all-in-one, open developer workstation engineered for speed, privacy, and zero-friction developer productivity. It consolidates **147+ daily developer utilities** into a single cohesive, high-performance interface with dark **Carbon & Copper** aesthetics.
 
-> the most common developer utilities should feel fast, private, and consistent in one premium workspace.
-
-It brings together the tools developers use every day for JSON, encoding, CSS, images, network debugging, HTML, JavaScript, and more.
-
-No installation.
-No signup.
-No unnecessary friction.
+Most online developer tools are scattered across spammy websites that send private payloads, tokens, and credentials to third-party servers. **DevKitty runs client-side tools 100% inside your browser** — no data leaves your machine.
 
 ---
 
-## Why DevKitty Exists
+## ⚡ Core Capabilities
 
-The web is full of scattered utility sites.
+### 1. 🧰 147+ Client-Side Developer Tools
+- **Data & Formatters:** JSON Formatter & Validator, XML, YAML, SQL Beautifier, CSV to JSON, TOML.
+- **Crypto & Encoding:** JWT Decoder, Base64, URL Encoder, MD5/SHA-256/SHA-512 Hash Generators, HMAC, RSA Keypair Generator, UUID v4/v7.
+- **Network & Security:** cURL to Fetch/Python/Node converter, HTTP Status Code Inspector, Subnet/CIDR Calculator, DNS Lookup.
+- **Web & CSS:** CSS Minifier, Gradient Generator, Box Shadow Builder, Bezier Curve Tester, Flexbox/Grid Playground.
+- **Time & Scheduling:** Cron Expression Explainer & Visualizer, Epoch/Unix Timestamp Converter, Timezone Diff.
+- **Text & Code:** Regex Tester, Markdown Live Preview, Diff Checker, Code Screenshot Generator.
 
-One site formats JSON.
-Another site decodes Base64.
-Another site generates hashes.
-Another site tests regex.
+### 2. 📡 Webhook Inspector & Replayer
+- Instant permanent webhook endpoint (`https://devkitty.lovable.app/api/public/hook/:token`).
+- Live real-time incoming request feed with HTTP method, headers, query, and payload inspection.
+- 1-tap **Copy as cURL** with sensitive token masking.
+- Forward and replay payloads directly to local/staging URLs.
 
-Most of them are inconsistent, cluttered, or built like temporary demos.
+### 3. ⏱️ CronKit Monitor
+- Zero-dependency cron heartbeat monitor.
+- Automated health tracking: Healthy, Degraded, and Down status alerts.
+- Instant webhook & Telegram channel alert notifications when a scheduled job misses its heartbeat.
 
-DevKitty takes a different path.
-
-It is built as a premium developer workstation on the web with one visual language, one design system, and one product standard.
-
----
-
-## What DevKitty Includes
-
-### Current tool families
-
-- JSON and data utilities
-- Encoding and cryptography helpers
-- CSS utilities
-- HTML tools
-- JavaScript tools
-- Image utilities
-- Network and API tools
-- Developer workflow helpers
-- Text utilities
-- Regex tools
-- Date and time tools
-- ID and random generators
-
-### Planned expansion
-
-DevKitty is being built toward 100+ carefully crafted tools.
+### 4. 📱 Mobile Mission Control (Telegram Mini App)
+- Native Telegram Mini App integration (`@Devkittybot`).
+- Tap-friendly emergency dev tools on your phone without desktop clutter.
+- Group & Channel bot integration for team developer utilities and instant incident alerts.
 
 ---
 
-## Design Philosophy
+## 🛡️ Privacy & Security Guarantee
 
-DevKitty follows a silent-luxury design language inspired by products like:
-
-- Linear
-- Raycast
-- Vercel
-- Apple Developer Documentation
-- Bloomberg Terminal
-- Arc Browser
-- Muji
-- Aesop
-
-The interface is dark, calm, minimal, and technical.
-
-The product relies on:
-
-- precision
-- spacing
-- typography
-- contrast
-- consistency
-- restraint
+- **Zero Server Storage for Offline Tools:** Your JSON, JWT tokens, API responses, and database queries are processed entirely in browser memory.
+- **No Third-Party Trackers:** No telemetry selling or invasive advertising.
+- **Masked Secrets:** Webhook payloads and cURL generators automatically mask Authorization and Bearer tokens by default.
 
 ---
 
-## Privacy
+## 🏗️ Architecture & Tech Stack
 
-Privacy is a core feature.
-
-Whenever technically possible:
-
-- Data stays in the browser
-- Files stay local
-- Uploads are avoided
-- Accounts are not required
-- Tracking-heavy flows are avoided
+- **Framework:** React 19 + TanStack Start (full-stack SSR/edge-ready architecture)
+- **Styling:** Tailwind CSS v4 + Semantic Carbon & Copper Design System
+- **Routing & State:** TanStack Router + TanStack Query
+- **Edge Functions:** Cloudflare Workers runtime
+- **Database / Auth:** Supabase (PostgreSQL with Row Level Security)
+- **Telegram SDK:** WebApp SDK with Ed25519 signature verification
 
 ---
 
-## Roadmap
+## 🚀 Quick Links & Getting Started
 
-### Foundation
-
-- Premium website
-- Core tools
-- Global search
-- Responsive UI
-- Documentation structure
-
-### Expansion
-
-- 50+ production-ready tools
-- Search filters
-- Related tools
-- Keyboard shortcuts
-- Better mobile support
-
-### Platform
-
-- 100+ tools
-- Progressive Web App
-- Browser extension
-- CLI
-- Public API
-- Developer SDK
+| Resource | Link | Description |
+| :--- | :--- | :--- |
+| **Production Web App** | [devkitty.lovable.app](https://devkitty.lovable.app) | Full desktop and mobile browser console |
+| **Telegram Bot** | [@Devkittybot](https://t.me/Devkittybot) | Telegram Mini App and team bot alerts |
+| **Developer Docs** | [/docs](https://devkitty.lovable.app/docs) | 180+ interactive guides and tool references |
+| **Machine-Readable API** | [/llms.txt](https://devkitty.lovable.app/llms.txt) | LLM crawler-friendly API and tool directory |
 
 ---
 
-## Tech Stack
+## 🤝 Contributing
 
-- React
-- TypeScript
-- Vite
-- Tailwind CSS
-- shadcn/ui
-- Lucide React
+We welcome community contributions, bug fixes, and new tool proposals!
 
----
+1. Fork the Project
+2. Create your Feature Branch (`git checkout -b feature/AmazingTool`)
+3. Commit your Changes (`git commit -m "Add AmazingTool"`)
+4. Push to the Branch (`git push origin feature/AmazingTool`)
+5. Open a Pull Request
 
-## Contributing
-
-DevKitty welcomes:
-
-- Bug reports
-- Tool requests
-- UX improvements
-- Accessibility fixes
-- Documentation improvements
-
-Please read `CONTRIBUTING.md` before opening a pull request.
+Please read our [Contributing Guidelines](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ---
 
-## Feature Requests
+## 📄 License
 
-Missing a tool you use often?
-
-Open a tool request using the repository templates.
-
----
-
-## Project Status
-
-🚧 Active development
-
-DevKitty is being built in public with a focus on quality, consistency, and long-term usefulness.
-
----
-
-## Vision
-
-> Build the most beautiful, privacy-first, developer-friendly toolbox on the web.
+This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
 
 ---
 
 <div align="center">
 
-### Built with precision.
-
-**Made for developers.**
-
-⭐ Star this repository if DevKitty is useful to you.
+Made with ❤️ by **[Krishna Labs](https://github.com/thekrishnalabs)**
 
 </div>
