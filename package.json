@@ -1,0 +1,29 @@
+{
+  "name": "devkitty",
+  "version": "1.0.0",
+  "description": "Fast, privacy-first developer tools suite, webhook inspector, cron heartbeat monitor & mobile mission control.",
+  "author": "Krishna Labs <hello.krishnalabs@gmail.com> (https://github.com/thekrishnalabs)",
+  "license": "MIT",
+  "homepage": "https://devkitty.lovable.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thekrishnalabs/devkitty.git"
+  },
+  "bugs": {
+    "url": "https://github.com/thekrishnalabs/devkitty/issues"
+  },
+  "keywords": [
+    "developer-tools",
+    "devtools",
+    "utilities",
+    "webhook-inspector",
+    "cron-monitor",
+    "jwt-decoder",
+    "json-formatter",
+    "telegram-mini-app",
+    "open-source"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
